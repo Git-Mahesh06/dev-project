@@ -1,0 +1,5 @@
+[master]
+localhost ansible_connection=local
+
+[ci-agent]
+agent ansible_host=20.2.114.68 ansible_user=vm
